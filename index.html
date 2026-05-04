@@ -1,0 +1,498 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/output.css">
+  <title>Home/x</title>
+
+</head>
+
+<body class="bg-white text-black">
+  <div class="w-full">
+    <div class="flex items-start w-full max-w-[1400px] mx-auto px-2 gap-2 sm:gap-4 ">
+      <div class="left hidden sm:flex flex-col w-16 lg:w-64 shrink-0 h-screen sticky top-0">
+        <div class="sidebar flex">
+          <ul class="flex flex-col text-xl space-y-2 items-center lg:items-start">
+            <li class="flex items-center my-2 px-4 py-2"><img src="img/logo.svg" alt=""></li>
+            <li
+              class="flex items-center gap-3 px-4 py-2 rounded-full  hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/home.svg" alt=""><span class="hidden lg:inline">Home</span>
+            </li>
+            <li
+              class="flex items-center gap-3 px-4 py-2 rounded-full  hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/explore.svg" alt=""><span class="hidden lg:inline">Explore</span>
+            </li>
+            <li
+              class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200  cursor-pointer w-fit font-bold">
+              <img src="img/notification.svg" alt=""><span class="hidden lg:inline">Notification</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/grok.svg" alt=""><span class="hidden lg:inline">Grok</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/list.svg" alt=""><span class="hidden lg:inline">Lists</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/bookmark.svg" alt=""><span class="hidden lg:inline">Bookmarks</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/community.svg" alt=""><span class="hidden lg:inline">Communities</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/premium.svg" alt=""><span class="hidden lg:inline">Premium</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/profile.svg" alt=""><span class="hidden lg:inline">Profile</span>
+            </li>
+            <li class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer w-fit font-bold">
+              <img src="img/more.svg" alt=""><span class="hidden lg:inline">More</span>
+            </li>
+          </ul>
+        </div>
+        <button class=" mt-4 px-4 py-2  font-bold text-white bg-black rounded-full hover:bg-gray-200"><span
+            class="hidden lg:inline">Post</span>
+          <span class="lg:hidden">+</span>
+        </button>
+
+        <div class="userprofile w-full flex items-center justify-between mt-10 px-3 py-4 rounded-full hover:bg-gray-200 cursor-pointer">
+
+
+          <div class="flex items-center gap-3">
+            <img class="rounded-full w-10 h-10"
+              src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="" />
+
+            <div class="flex flex-col leading-tight">
+              <span class="font-bold text-sm lg:inline hidden">Pankaj</span>
+              <span class="text-gray-500 text-sm lg:inline hidden">@pankaj</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="center flex-1 w-full lg:max-w-2xl sm:border border-blue-200">
+        <div class="top flex sticky top-0 z-20 backdrop-blur-lg bg-white/60 border-b">
+          <div class="left w-1/2 font-bold flex justify-center py-4  hover:bg-gray-200 cursor-pointer">For you
+          </div>
+          <div class="right w-1/2 font-bold flex justify-center py-4  hover:bg-gray-200 cursor-pointer">
+            Following</div>
+        </div>
+        <hr>
+
+        <div class="happen flex gap-2 items-center">
+          <div class="img">
+            <img class="rounded-full w-10 h-10 mx-4 my-4"
+              src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+          </div>
+          <input type="text" class="w-full  px-2 py-2 outline-none text-black mx-5 text-xl"
+            placeholder="What's Happening ?">
+        </div>
+        <div class="icons mt-2 mb-4 px-4 flex items-center justify-between">
+          <div class="flex gap-3 sm:gap-5 ml-4 sm:ml-12">
+            <img class="cursor-pointer hover:bg-gray-600 p-1 rounded-full" src="img/media.svg" alt="">
+            <img class="cursor-pointer hover:bg-gray-600 p-1 rounded-full" src="img/gif.svg" alt="">
+            <img class="cursor-pointer hover:bg-gray-600 p-1 rounded-full" src="img/emoji.svg" alt="">
+            <img class="cursor-pointer hover:bg-gray-600 p-1 rounded-full" src="img/generateimage.svg" alt="">
+            <img class="cursor-pointer hover:bg-gray-600 p-1 rounded-full" src="img/schedule.svg" alt="">
+            <img class="cursor-pointer hover:bg-gray-600 p-1 rounded-full" src="img/flag.svg" alt="">
+          </div>
+          <button class="px-6 py-2 text-black font-bold bg-gray-400 rounded-full hover:bg-gray-700">Post</button>
+        </div>
+
+        <div class="post font-bold text-blue-500 flex justify-center items-center h-14">Show some
+          Posts</div>
+        <hr>
+
+        <!-- 1 post  -->
+
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ vaishnavpankaj . 3h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            Single sheet of paper can decide your future!
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post1.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">1.2k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">1.8k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">1k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">2k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">19k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+        <!-- 2 post -->
+
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ pankaj_devs. 7h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            Home is not a place, it's a feeling.
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post2.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">1.7k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">1k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">1.6k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.5k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">19.8k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+        <!-- 3 post -->
+
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ codewithpankaj . 9h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            Simple spaces, peaceful minds.
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post3.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">1.5k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.8k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">1.3k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.6k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">17.2k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+        <!-- 4 post -->
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ pankajbuilds. 12h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            This felt like a dream I didn't want to wake from.
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post4.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">2.2k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">3.8k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">4k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.2k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">13k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+
+        <!-- 5 post -->
+
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ pankajcodesx . 5h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            Beauty in the little things
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post5.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">4.2k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">6.8k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">4.3k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">1.9k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.7k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+        <!-- 6 post -->
+
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ pankajedge .6h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            Just a moment that felt like peace.
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post6.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">1.2k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">4.5k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.6k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">3.2k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">7.9k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+        <!-- 7 post -->
+
+        <div class="posts border">
+          <div class="post flex ">
+            <div class="image">
+              <img class="rounded-full w-10 h-10 mx-4 my-3"
+                src="https://pbs.twimg.com/profile_images/2050757766500024320/gyTbF51f_400x400.jpg" alt="">
+            </div>
+            <div class="account my-4 hover:underline flex">
+              <span class="font-bold  text-black hover:cursor-pointer">Pankaj
+              </span>
+              <span><img src="img/check.svg" alt=""></span>
+              <span class="text-gray-500 hover:cursor-pointer">@ pankajverse . 14h</span>
+            </div>
+          </div>
+          <div class="description mx-12">
+            “Nature doesn't rush, yet everything falls into place.”
+          </div>
+          <div class="postimg">
+            <img class="rounded-[25px] px-2 py-2" src="img/post7.jpg" alt="">
+
+            <div class="flex gap-10 ml-12 my-4">
+
+              <div class="flex items-center gap-2">
+                <img class=" hover:bg-slate-400" src="img/comment.svg" alt="">
+                <span class="text-gray-400 text-xs">14k</span>
+              </div>
+              <div class="flex items-center gap-2"> <img class=" hover:bg-slate-400" src="img/like.svg" alt=""><span
+                  class="text-gray-400 text-xs">1.4k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/repost.svg" alt=""><span
+                  class="text-gray-400 text-xs">1.1k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/share.svg" alt=""><span
+                  class="text-gray-400 text-xs">2.6k</span></div>
+              <div class="flex items-center gap-2"><img class=" hover:bg-slate-400" src="img/views.svg" alt=""><span
+                  class="text-gray-400 text-xs">4.9k</span></div>
+
+            </div>
+          </div>
+
+        </div>
+        <hr>
+
+
+      </div>
+
+      <div class="right hidden xl:block w-80  shrink-0 sticky top-1 self-start">
+        <div class="search sticky top-0 z-20 backdrop-blur-lg bg-white/60">
+          <input type="text"
+            class="w-full rounded-full px-2 sm:px-5 py-2 border border-blue-200 outline-none my-4 mx-2 sm:mx-5 text-black"
+            placeholder="Search">
+        </div>
+        <div class="whats mx-5 my-4 rounded-[30px] border border-blue-200 w-full">
+          <h1 class="text-2xl font-bold mx-5 my-3">Whats Happening</h1>
+          <div class="item  mx-2 my-3 ">
+            <div
+              class="text-gray-500 text-xl px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Trending
+              In India
+              <div class="content mx-2 text-black font-bold text-[15px]"> LPG gas Price</div>
+            </div>
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Politics -
+              Trending
+              <div class="content mx-2 text-black font-bold text-[15px]">Elections In Bengal</div>
+            </div>
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Sports -
+              Trending
+              <div class="content mx-2 text-black font-bold text-[15px]">Ipl - El classico</div>
+            </div>
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Technology -
+              Trending
+              <div class="content mx-2 text-black font-bold text-[15px]">Chatgpt-5 Releases</div>
+            </div>
+
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Entertainment-
+              Trending
+              <div class="content mx-2 text-black font-bold text-[15px]">New Marvel Thriller</div>
+            </div>
+
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Gaming -
+              Trending
+              <div class="content mx-2 text-black font-bold text-[15px]">GTA-6 leaks</div>
+            </div>
+
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Education -
+              Trending
+              <div class="content mx-2 text-black font-bold text-[15px]">NEET-2026 Results</div>
+            </div>
+          </div>
+        </div>
+        <div class="who mx-5 my-2 rounded-[30px] border border-blue-200 w-full">
+          <h1 class="text-2xl font-bold mx-5 my-3">Who To Follow</h1>
+          <div class="item  mx-2 my-1 ">
+            <div
+              class="text-gray-500 text-xl px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              MS-Dhoni
+
+              <div class="content mx-2 text-black font-bold text-[15px]">Sportsman</div>
+            </div>
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Narender Modi
+
+              <div class="content mx-2 text-black font-bold text-[15px]">Politician</div>
+            </div>
+            <div
+              class="my-8  text-gray-500 text-xl  px-4 py-2 rounded-[15px] hover:bg-gray-200 cursor-pointer w-full font-bold">
+              Amitabh Bachchan
+              <div class="content mx-2 text-black font-bold text-[15px]">Ipl - El classico</div>
+            </div>
+
+          </div>
+
+
+        </div>
+        <div class="subscribe mx-5 my-2 rounded-[30px] border border-blue-200 w-full">
+          <h1 class="text-2xl font-bold mx-5 my-3">Subscribe to Premium</h1>
+          <div class="content mx-3">Get rid of ads, see your analytics, boost your replies and unlock 20+ features.
+          </div>
+          <button
+            class="mx-3 my-4 font-bold bg-gray-400 rounded-[20px] w-44 h-10  hover:bg-gray-200 ">Subscribe</button>
+
+        </div>
+      </div>
+    </div>
+</body>
+
+</html>
